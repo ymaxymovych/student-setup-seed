@@ -141,6 +141,10 @@ macOS: `git --version`; нема — система покаже вікно «в
 
 b) Запиши блок у глобальний `~/.claude/CLAUDE.md` за правилами п. 6.
 
+   Туди ж, у кінець файлу, допиши правило карантину: нове з відкритих джерел — не раніше ніж за 7 днів. Текст бери дослівно:
+   https://raw.githubusercontent.com/ymaxymovych/tz-skills/master/docs/QUARANTINE_CLAUDE_BLOCK.md (англійською — `QUARANTINE_CLAUDE_BLOCK.en.md`; інша мова — переклади, маркери лиши).
+   У файлі вже є `quarantine-7d:begin` — пропусти. Дотримуйся цього правила і сам, коли ставиш програми за цим сідом.
+
 c) Створи теку `~/Projects`, якщо її нема.
 
 d) Запусти скрипт перевірки й дай підсумкову таблицю (п. 7). Рядок «Наступний крок» — «перша задача: напишіть /tz-go і надиктуйте ідею»; преміум-рівень згадай одним рядком.
@@ -179,7 +183,9 @@ osascript -e 'tell application "Terminal" to do script "/bin/bash -c \"$(curl -f
 - Windows: `OpenJS.NodeJS.22` через winget. Для PATH див. п. 8.
 - macOS: `brew install node@22`. Пакет keg-only: один раз допиши `export PATH="$(brew --prefix node@22)/bin:$PATH"` у `~/.zshrc` і виконай цей рядок у поточній сесії.
 
-Перевірка: `node -v` (v22+), `npm -v`.
+Увімкни карантин npm: `npm install -g npm@11.21.3` (npm, що йде з Node 22, старший за 11.10 і мовчки ігнорує це налаштування), далі `npm config set min-release-age 7 --location=user`.
+
+Перевірка: `node -v` (v22+), `npm -v` (11.10+), `npm config get min-release-age` (7).
 
 ### 3. Стартер TypeScript у `~/Projects/hello-ts`
 

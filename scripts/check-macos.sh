@@ -50,6 +50,8 @@ printf '%-5s %-8s %-20s %s\n' INFO free "Chrome extension" "checked by Claude: l
 
 [ -f "$CLAUDE_MD" ] && grep -Eq 'student-setup-seed:begin v[0-9]+' "$CLAUDE_MD" && grep -q 'student-setup-seed:end' "$CLAUDE_MD"
 row free "CLAUDE.md block" $? "$CLAUDE_MD"
+grep -q 'quarantine-7d:begin' "$CLAUDE_MD" 2>/dev/null
+row free "7-day quarantine" $? "$CLAUDE_MD"
 [ -d "$PROJECTS" ]
 row free "~/Projects" $? "$PROJECTS"
 
