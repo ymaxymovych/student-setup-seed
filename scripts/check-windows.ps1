@@ -42,6 +42,8 @@ Info 'free' 'Chrome extension' 'checked by Claude: list tabs with Claude in Chro
 
 $blockOk = (Test-Path $claudeMd) -and ((Get-Content -Raw -Encoding UTF8 $claudeMd) -match 'student-setup-seed:begin v\d+[\s\S]*student-setup-seed:end')
 Row 'free' 'CLAUDE.md block' $blockOk $claudeMd
+$quarantineOk = (Test-Path $claudeMd) -and ((Get-Content -Raw -Encoding UTF8 $claudeMd) -match 'quarantine-7d:begin')
+Row 'free' '7-day quarantine' $quarantineOk $claudeMd
 Row 'free' '~/Projects' (Test-Path $projects) $projects
 
 # Premium tier

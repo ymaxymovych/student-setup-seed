@@ -16,6 +16,7 @@
 |---|:---:|:---:|
 | Перевірка [Wispr Flow](https://wisprflow.ai/r?YAROSLAV235), Claude Desktop, [розширення Chrome](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) | ✓ | ✓ |
 | Правила роботи з тобою в глобальному `CLAUDE.md` | ✓ | ✓ |
+| Карантин: Claude не ставить нового з відкритих джерел, доки йому не виповниться 7 днів | ✓ | ✓ |
 | Робоча тека `~/Projects` | ✓ | ✓ |
 | Git (потрібен для СКІЛ 0) | ✓ | ✓ |
 | Node.js 22 | | ✓ |
